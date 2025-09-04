@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981712480780",
+    "project_id": "campus-ba7ab",
+    "storage_bucket": "campus-ba7ab.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981712480780:android:781953593145b1e4381c29",
+        "android_client_info": {
+          "package_name": "com.example.cart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpsnmffJMNFakSlVfLA9otb9chRLaViM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

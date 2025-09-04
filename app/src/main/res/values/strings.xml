@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Quick Fix</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="close_button_description">Close</string>
+    <string name="sell_fab_description">Sell in item</string>
+    <string name="not_have_account_register">Not Have Account? <b>Register</b></string>
+    <string name="back_button_desc">Back</string>
+    <string name="forgot_password_recover">Forgot Password?<b>Recover</b></string>
+    <string name="already_have_an_account_login">Already Have An Account?<b>Login</b></string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="add_photo_desc">add photo</string>
+    <string name="tool_bar_gps_button_desc">tool bar gps </string>
+    <string name="back_button_description">Back</string>
+    <string name="add_image_button_desc">Add an image</string>
+    <string name="location_autocomplete_desc">Select a location</string>
+    <string name="price_symbol">Experience</string>
+    <string name="default_web_client_id">981712480780-duoqfbp4stjt9car6l1i2v5je3tu2rfa.apps.googleusercontent.com</string>
+
+    <string name="google_map_api_key">AIzaSyBJa4JKbShKIBRjXpvX4IsJg_kJwXnolX0</string>
+    <string name="lorem_ipsum">
+
+    </string>
+
+</resources>
