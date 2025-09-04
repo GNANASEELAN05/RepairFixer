@@ -21,7 +21,7 @@
     <string name="price_symbol">Experience</string>
     <string name="default_web_client_id">981712480780-duoqfbp4stjt9car6l1i2v5je3tu2rfa.apps.googleusercontent.com</string>
 
-    <string name="google_map_api_key">AIzaSyBJa4JKbShKIBRjXpvX4IsJg_kJwXnolX0</string>
+    <string name="google_map_api_key"></string>
     <string name="lorem_ipsum">
 
     </string>
